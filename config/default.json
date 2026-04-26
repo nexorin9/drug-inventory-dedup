@@ -1,0 +1,10 @@
+{
+  "timeWindowDays": 30,
+  "batchNoFormat": "^[A-Z0-9]{8,20}$",
+  "alertThreshold": 1,
+  "logLevel": "info",
+  "colorOutput": true,
+  "jsonOutput": false,
+  "logFilePath": "./logs/alert.log",
+  "dataFilePath": "./data/sample_inventory.json"
+}

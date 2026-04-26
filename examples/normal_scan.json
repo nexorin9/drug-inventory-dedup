@@ -1,0 +1,18 @@
+[
+  {
+    "batchNo": "X20260315",
+    "supplier": "国药集团",
+    "drugName": "维生素C片",
+    "quantity": 200,
+    "scanTime": "2026-04-24T08:00:00.000Z",
+    "operator": "王药师"
+  },
+  {
+    "batchNo": "Z20260320",
+    "supplier": "华润医药集团",
+    "drugName": "布洛芬缓释胶囊",
+    "quantity": 300,
+    "scanTime": "2026-04-24T09:30:00.000Z",
+    "operator": "李药师"
+  }
+]

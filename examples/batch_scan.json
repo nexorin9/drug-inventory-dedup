@@ -1,0 +1,42 @@
+[
+  {
+    "batchNo": "C20260301",
+    "supplier": "上海医药集团",
+    "drugName": "头孢克肟分散片",
+    "quantity": 150,
+    "scanTime": "2026-04-24T10:00:00.000Z",
+    "operator": "赵药师"
+  },
+  {
+    "batchNo": "D20260305",
+    "supplier": "国药集团",
+    "drugName": "阿奇霉素片",
+    "quantity": 100,
+    "scanTime": "2026-04-24T10:05:00.000Z",
+    "operator": "钱药师"
+  },
+  {
+    "batchNo": "E20260310",
+    "supplier": "华润医药集团",
+    "drugName": "蒙脱石散",
+    "quantity": 200,
+    "scanTime": "2026-04-24T10:10:00.000Z",
+    "operator": "孙药师"
+  },
+  {
+    "batchNo": "B20260101",
+    "supplier": "华润医药集团",
+    "drugName": "阿莫西林胶囊",
+    "quantity": 500,
+    "scanTime": "2026-04-24T10:15:00.000Z",
+    "operator": "周药剂师"
+  },
+  {
+    "batchNo": "F20260315",
+    "supplier": "上海医药集团",
+    "drugName": "奥美拉唑肠溶胶囊",
+    "quantity": 180,
+    "scanTime": "2026-04-24T10:20:00.000Z",
+    "operator": "吴药师"
+  }
+]
